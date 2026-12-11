@@ -35,8 +35,7 @@ function setupReveals() {
     '.owner-intro > *',
     '.services article',
     '.testimonial h2, .review',
-    '.team .section-heading > *',
-    '.team-grid article',
+    '.founder-photo, .founder-copy > *',
     '.contact-content > *',
   ];
   for (const selector of groups) reveal([...document.querySelectorAll(selector)]);
